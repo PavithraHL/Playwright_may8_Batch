@@ -1,0 +1,122 @@
+
+//forEach(), map(), filter(), reduce(), some(), every()
+//common in all methods: every methods takes function as an argument(paameter)
+
+//1. forEach()---executes a function once for each array element, it takes parameter as function
+//
+//syntax: 
+//Array.forEach(function(currentvalue, index, array) {
+
+//})
+//currentvalue--the current element being processed in array
+//index--index of the current element, it is optional
+//array--optional
+
+//ex1: get index of all the fruits and value
+//arrow function
+let fruits=["pappaya", "orange","mango","banana"]
+
+/*fruits.forEach(function(element,i){
+
+    console.log(i,element)
+})                 
+*/
+//ex2: print all the names in uppercase
+
+let fruits=["pappaya", "orange","mango","banana"]
+fruits.forEach((element)=> {
+    console.log(element.toUpperCase())
+
+})
+
+//---------------------------------------------
+//map()  creates a new array with the result of calling the function on every element of array
+//syntax: Array.map((element,indexedDB,array)=>{})
+
+    let num=[1,2,3,5,6]
+     let sqrnum=num.map((elements)=>{
+        return elements*elements
+
+
+     })
+ console.log(sqrnum)
+
+ console.log(sqrnum.length)
+
+ //ex 3 double the number
+ let number=[1,2,3,4,5]
+
+ let double=number.map((element)=>{
+    return element*2
+
+
+ })
+console.log(double)
+//--------------------------------------------------------
+
+//3. filter()
+Array.filter((elemnent)=>{
+
+}
+)
+
+//ex1 creates new array with all th eelement, that pass/satify the function
+
+//ex 1.:get only even number from the array
+
+let numbers=[1,2,3,4,5,6,7]
+
+let evennum=numbers.filter((elements)=>{
+     if(elements%2 ===0)
+        return elements
+}
+)
+console.log(evennum)
+
+//ex 2 get num greater than 3
+
+let numbers=[1,2,3,4,5]
+let filternumber=numbers.filter((num)=>num>3)
+ 
+
+console.log(filternumber)
+//---------------------------------------------------------------------------
+
+//4. reduce()  :applies a function on every elemet of an array and returns single value
+
+//ex 1: get total sum of ele
+
+let numbers=[1,4,5]
+
+let total=numbers.reduce((sum,num)=>{
+ return sum+num
+
+},0)
+console.log(total)
+//-------------------------------------------------
+//5. some()---it return true when atleast one elements satify the function or else false
+//array.some((element)=>{})
+
+    //ex1  check array contain  atleast one negative value
+
+    let numbers=[1,2,3,-1]
+    let negative=numbers.some((element)=>
+    {
+       return element<0
+
+    })
+    console.log(negative)
+    //-------------------------------------------------------
+    //6. every()
+   //syntax:  Array,every((element=>{}))
+
+    //ex 1: check all are even
+
+    let numbers=[1,3,5,7]
+
+    let evennum=numbers.some((num)=>{
+       return num%2==0
+
+    })
+
+console.log(evennum)   //false

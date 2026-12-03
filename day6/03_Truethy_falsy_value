@@ -1,0 +1,3 @@
+//javascript has truethy and falsy values
+//truthy: non empty strings, non empty numbers,object{} ,arrays[]
+//falsy:  empty strings,  null, undefined, NaN, 0

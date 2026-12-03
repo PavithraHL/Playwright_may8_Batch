@@ -1,0 +1,99 @@
+
+/*a promise is a declaration or assurance that you will defnitely do something 
+
+syntax for creating promise
+
+let promise=new promise((resolve,reject)=>
+{
+    resolve(msg)    //resolve promises 
+    reject(error)    //reject promise
+    
+})
+    mypromise
+    .then((value)=>
+    {
+})
+    .catch((error)=>
+    {
+        
+    })
+
+    .finallu(())
+    {
+    }
+
+*/
+
+//Example1:  order ready notification
+
+let order=new Promise((resolve, reject)=>
+{
+let orderready=true
+if (orderready){
+    resolve("order is ready")
+}
+else{
+    reject("order failed")
+}
+
+
+})
+
+
+//consume the promises
+
+order.then((msg)=>{
+    console.log(msg)
+})
+
+.catch((errormsg)=>
+{
+    console.log("errormsg")
+})
+.finally(()=>
+{
+    console.log("process completed")
+})
+
+
+//example 2: API call promise resolved
+//.then() runs only when the promise resolves successfully
+
+let apicall=new Promise((resolve,reject)=>
+{
+    let response={status:200,body:"user data"}
+    resolve({status:200,body:"user data"})
+})
+
+apicall
+.then((response)=>
+{
+    console.log(response)
+    console.log(response.status)
+    console.log(response.body)
+})
+
+//example 3 API call promise rejected
+
+let apicall=new Promise((resolve,reject)=>
+{
+   
+    reject("500 error")
+})
+
+apicall.then((response)=>
+{
+    console.log(response)
+
+})
+.catch((error)=>
+{
+    console.log(error)
+})
+
+//example 4: promises.all(runs multiple promises in parallel)
+
+let checkAuth= new Promise((resolve, reject) => {
+    
+    
+})

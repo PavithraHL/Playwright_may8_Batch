@@ -1,0 +1,14 @@
+let score=50
+
+if(score>=90){
+    console.log("Excellent")
+    }
+    else if (score>=80){
+        console.log("good")
+        
+    } else if(score>=50){
+        console.log("average")
+        
+    }else if(score>=40){
+        console.log("fail")
+    }
